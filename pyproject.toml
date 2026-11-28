@@ -1,0 +1,62 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "auto2john"
+version = "0.1.0"
+description = "Detect protected files and run the matching John the Ripper *2john converter"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [
+    {name = "vulnquest", email = "vulnquest58@users.noreply.github.com"}
+]
+keywords = [
+    "john-the-ripper",
+    "hashcat",
+    "password-recovery",
+    "forensics",
+    "hash-extraction",
+    "security-tools",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Information Technology",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Security",
+]
+
+[project.urls]
+Homepage = "https://github.com/vulnquest58/auto2john"
+Documentation = "https://github.com/vulnquest58/auto2john#readme"
+Repository = "https://github.com/vulnquest58/auto2john"
+Issues = "https://github.com/vulnquest58/auto2john/issues"
+Discussions = "https://github.com/vulnquest58/auto2john/discussions"
+Changelog = "https://github.com/vulnquest58/auto2john/blob/main/CHANGELOG.md"
+Security = "https://github.com/vulnquest58/auto2john/security/policy"
+HashVault = "https://github.com/vulnquest58/HashVault"
+
+[project.optional-dependencies]
+magic = ["python-magic>=0.4.27"]
+dev = [
+    "pytest>=8.0.0",
+    "ruff>=0.5.0",
+]
+
+[project.scripts]
+auto2john = "auto2john:main"
+
+[tool.setuptools]
+py-modules = ["auto2john"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
