@@ -1,4 +1,3 @@
-#!/usr/bin/env python3
 """Detect protected files, run the matching John the Ripper *2john helper, and
 write the extracted hash lines to a permission-restricted output file.
 
